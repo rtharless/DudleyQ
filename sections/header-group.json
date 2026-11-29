@@ -17,13 +17,13 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Free shipping for orders $75+. Black-owned &nbsp;EST 1967",
+            "text": "CYBER SALE Free shipping for orders of 3+ products. Use CYBER26 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Ends &nbsp;11-29 at midnight EST",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "1.125rem",
             "weight": "",
             "letter_spacing": "normal",
-            "case": "uppercase",
+            "case": "none",
             "text_color": "#f6f6f3"
           },
           "blocks": {}
